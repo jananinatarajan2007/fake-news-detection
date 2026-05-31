@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake News Detector</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align:center;
+            background:#f4f4f4;
+        }
+
+        .container{
+            width:60%;
+            margin:auto;
+            margin-top:50px;
+        }
+
+        h1{
+            border:2px solid black;
+            padding:20px;
+            background:white;
+        }
+
+        form{
+            border:2px solid black;
+            padding:20px;
+            background:white;
+            margin-top:20px;
+        }
+
+        textarea{
+            width:80%;
+            height:120px;
+            padding:10px;
+        }
+
+        button{
+            padding:10px 20px;
+            cursor:pointer;
+        }
+
+        h2{
+            margin-top:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Fake News Detection System</h1>
+
+    <form method="POST">
+
+        <h3>Enter News Information</h3>
+
+        <textarea name="news" required>{{ user_text }}</textarea>
+
+        <br><br>
+
+        <button type="submit">Check News</button>
+
+    </form>
+
+    <h2>{{ result }}</h2>
+
+</div>
+
+</body>
+</html>
